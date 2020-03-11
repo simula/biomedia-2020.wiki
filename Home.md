@@ -12,3 +12,11 @@
 
 3. Receive your evaluation results from the task organizers. Your results will be reported in terms of the official evaluation metric of the task, which you must report in the submission. 
 Make sure that your paper describes exactly the conditions for which you submitted runs in Step 2 above.
+
+# Task schedule
+
+| | | 
+| :---  | :---  |
+| Mai 1, 2020 | Test data release | 
+| June 29, 2020 | Deadline for result submission | 
+| | | 

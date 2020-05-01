@@ -15,4 +15,4 @@ The following files are provided in the Development dataset:
 * [Development dataset features](https://drive.google.com/file/d/1nx7ReEygwYn_ps6UmaGv2_onid-2f_0q/view?usp=sharing) archive contains the extracted visual feature descriptors for all the images from the Development Dataset.
 
 # Test Dataset
-Will be released shortly...
+Will be released soon

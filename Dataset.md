@@ -12,6 +12,6 @@ The development dataset for the task is the VISEM dataset containing data from 8
 The following files are provided in the Development dataset:
 
 * [Development dataset](datasets.simula.no/visem) archive contains raw images stored in the separate folders named accordingly to the name of the class images belongs to.
-* [Development dataset](https://drive.google.com/file/d/1nx7ReEygwYn_ps6UmaGv2_onid-2f_0q/view?usp=sharing) features archive contains the extracted visual feature descriptors for all the images from the Development Dataset.
+* [Development dataset features](https://drive.google.com/file/d/1nx7ReEygwYn_ps6UmaGv2_onid-2f_0q/view?usp=sharing) archive contains the extracted visual feature descriptors for all the images from the Development Dataset.
 
 # Test Dataset

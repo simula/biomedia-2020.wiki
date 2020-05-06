@@ -14,8 +14,8 @@ The following files are provided in the Development dataset:
 * [Development dataset](https://drive.google.com/file/d/1ByoGzWyztJg7fcqMPmYmnTTCeTxVVsA1) archive contains sets of videos and associated meta-data for 85 different participants.
 * [Development dataset features](https://drive.google.com/file/d/1xuxcdfVovAMD-IA_0zViLBL4Rhj4ID8N) archive contains the extracted visual feature descriptors for all videos (from the first 2 frames of every second).
 
-# Test Dataset (Released
-The following files are provided in the Development dataset:
+# Test Dataset (Released)
+The following files are provided in the Test dataset:
 
 [Test dataset](https://drive.google.com/open?id=1xuZsPEEjAgB7KVmtbmhtEKOfjqdMdAJZ) archive contains sets of videos and associated meta-data for 85 different participants split into three folds for 3-fold cross-validation.
 [Test dataset](https://drive.google.com/open?id=1UNJ3gkfcEo-6ftp-FAhvzE7sCUkU4IMF) archive contains the extracted visual feature descriptors for all videos (from the first 2 frames of every second) split into three folds for 3-fold cross-validation.

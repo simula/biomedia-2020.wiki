@@ -11,8 +11,11 @@ The development dataset for the task is the VISEM dataset containing data from 8
 
 The following files are provided in the Development dataset:
 
-* [Development dataset](https://drive.google.com/file/d/1ByoGzWyztJg7fcqMPmYmnTTCeTxVVsA1) archive contains raw images stored in the separate folders named accordingly to the name of the class images belongs to.
-* [Development dataset features](https://drive.google.com/file/d/1xuxcdfVovAMD-IA_0zViLBL4Rhj4ID8N) archive contains the extracted visual feature descriptors for all the images from the Development Dataset.
+* [Development dataset](https://drive.google.com/file/d/1ByoGzWyztJg7fcqMPmYmnTTCeTxVVsA1) archive contains sets of videos and associated meta-data for 85 different participants.
+* [Development dataset features](https://drive.google.com/file/d/1xuxcdfVovAMD-IA_0zViLBL4Rhj4ID8N) archive contains the extracted visual feature descriptors for all videos (from the first 2 frames of every second).
 
-# Test Dataset
-Will be released soon
+# Test Dataset (Released
+The following files are provided in the Development dataset:
+
+[Test dataset](https://drive.google.com/open?id=1xuZsPEEjAgB7KVmtbmhtEKOfjqdMdAJZ) archive contains sets of videos and associated meta-data for 85 different participants split into three folds for 3-fold cross-validation.
+[Test dataset](https://drive.google.com/open?id=1UNJ3gkfcEo-6ftp-FAhvzE7sCUkU4IMF) archive contains the extracted visual feature descriptors for all videos (from the first 2 frames of every second) split into three folds for 3-fold cross-validation.

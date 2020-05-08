@@ -8,7 +8,7 @@ The subtasks are the following:
 
 * Unsupervised sperm tracking - id: `tracking`.
 
-* Sperm tracking support tool - id: `tool`. 
+* Sperm tracking support tool - id: `tool`. For this task, we ask the participants to submit a GitHub repository which contains their developed piece of software. A link to the repository should suffice.
 
 # Submission format
 

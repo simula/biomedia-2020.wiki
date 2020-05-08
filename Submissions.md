@@ -30,18 +30,18 @@ For all submissions regarding the prediction, the submission file must be genera
 
 ``video id;% progressive sperm; % non-progressive sperm; % immotile sperm``
 
-**Morphology subtask (semi-colon-separated):**
-
-``video id;% sperm with head defects; % sperm with midpiece defects; % sperm with tail defects``
-
 #### Example for the motility subtask:
 
 ``1;0.9;0.09;0.01``
 
 ``12;0.2;0.41;0.39``
 
-``... ``       
+``... ``     
 
+**Morphology subtask (semi-colon-separated):**
+
+``video id;% sperm with head defects; % sperm with midpiece defects; % sperm with tail defects``
+  
 #### Example for the efficient morphology subtask:
 
 ``12;0.87;0.23;0.64``

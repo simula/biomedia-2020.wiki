@@ -28,6 +28,7 @@ For all submissions regarding the prediction, the submission file must be genera
 
 ### Motility subtask (semi-colon-separated)
 For the motility task, the `.csv` file should contain the video ID, percentage of progressive sperm, percentage of non-progressive sperm, and percentage of immotile sperm. The file should be ordered as shown below.
+
 ``video id;% progressive sperm; % non-progressive sperm; % immotile sperm``
 
 #### Example for the motility subtask:

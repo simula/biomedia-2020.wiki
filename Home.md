@@ -18,5 +18,5 @@ Make sure that your paper describes exactly the conditions for which you submitt
 | | | 
 | :---  | :---  |
 | Mai 1, 2020 | Test data release | 
-| June 29, 2020 | Deadline for result submission | 
+| June 30, 2020 | Deadline for result submission | 
 | | | 

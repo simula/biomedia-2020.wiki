@@ -6,9 +6,9 @@
 
 **Participation in this task involves the following steps:**
 
-1. Design your system on the development data (devset): download the development data and design your approach for the task;
+1. Design your system on the [development data](https://drive.google.com/file/d/1ByoGzWyztJg7fcqMPmYmnTTCeTxVVsA1): download the development data and design your approach for the task;
 
-2. Run your system on the test data (testset): when the test data is released, run your system on the test data. 
+2. Run your system on the [test data](https://drive.google.com/open?id=1xuZsPEEjAgB7KVmtbmhtEKOfjqdMdAJZ): when the test data is released, run your system on the test data. 
 
 3. Receive your evaluation results from the task organizers. Your results will be reported in terms of the official evaluation metric of the task, which you must report in the submission. 
 Make sure that your paper describes exactly the conditions for which you submitted runs in Step 2 above.

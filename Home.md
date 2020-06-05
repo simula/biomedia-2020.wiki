@@ -17,7 +17,12 @@ Make sure that your paper describes exactly the conditions for which you submitt
 
 | | | 
 | :---  | :---  |
-| Mai 1, 2020 | Test data release | 
+| Mai 1, 2020 | Test dataset available for download | 
 | June 30, 2020 | Deadline for result submission | 
-| July 13, 2020 | Deadline for paper submission | 
+| July 2, 2020 | Evaluation results released |  
+| July 2, 2020 | Evaluation results released |  
+| July 13, 2020 | Paper submission deadline |  
+| July 27, 2020 | Acceptance notification |  
+| August 10, 2020 | Camera-ready deadline |  
+| October 12, 2020 | First day of ACM Multimedia | 
 | | | 

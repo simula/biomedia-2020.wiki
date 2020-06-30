@@ -18,8 +18,8 @@ Make sure that your paper describes exactly the conditions for which you submitt
 | | | 
 | :---  | :---  |
 | Mai 1, 2020 | Test dataset available for download | 
-| June 30, 2020 | Deadline for result submission | 
-| July 6, 2020 | Evaluation results released |  
+| June 7, 2020 | Deadline for result submission | 
+| July 9, 2020 | Evaluation results released |  
 | July 13, 2020 | Paper submission deadline |  
 | July 27, 2020 | Acceptance notification |  
 | August 10, 2020 | Camera-ready deadline |  

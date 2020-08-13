@@ -6,7 +6,7 @@ The subtasks are the following:
 
 * Prediction of morphology - id: `morphology`. The predictions must be made using the dataset supplied with the task (visual features, videos, participant meta-data). The goal is to maximize the algorithm's performance in terms of prediction accuracy. The predictions should be made over three-fold cross-validation using the split supplied in the test dataset. For more information about cross-validation, you can read about it [here](https://en.wikipedia.org/wiki/Cross-validation_(statistics)).
 
-* Unsupervised sperm tracking - id: `tracking`.
+* Unsupervised sperm tracking - id: `tracking`. Submissions to this task are quite open. We leave it to you, the participant, to deliver the information in the way that you see fit.
 
 * Sperm tracking support tool - id: `tool`. For this task, we ask the participants to submit a GitHub repository which contains their developed piece of software. A link to the repository should suffice.
 
